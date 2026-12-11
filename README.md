@@ -79,8 +79,7 @@ Experimental/
 SD shakedown, AP alternating plasticity, R ratcheting, AP/R alternating plasticity near
 ratcheting (the verdict depends on the gauge radius).
 
-The first run of each code reads all the DIC exports and saves them as
-`strain_cache_<test>.npz` in `Nodal Displacements`; later runs read the cache and take seconds.
+Each code saves the strains of all the DIC exports as strain_cache_<test>.npz in Nodal Displacements, and reads that cache on later runs, which then take seconds. The caches of the ten tests are included (458 MB). If a cache is deleted, the code reads the exports again and rebuilds it.
 
 ## Theoretical
 
