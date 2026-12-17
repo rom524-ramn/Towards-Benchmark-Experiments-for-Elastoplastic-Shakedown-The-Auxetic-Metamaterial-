@@ -1,0 +1,89 @@
+{
+ "name": "Auxetic AA6061-T6",
+ "model": "three-hinge chain",
+ "geometry": {
+  "a": 24,
+  "b": 3,
+  "l": 6.5,
+  "t": 1,
+  "n": 2,
+  "rho": 1.5,
+  "width": 40.0,
+  "xi": 0.6190476190476191,
+  "A": 13.0
+ },
+ "sigma_Y": 282.75,
+ "Kt_tension": 1.6649774617193374,
+ "Kt_bending": 1.9763888888888896,
+ "delta": 0.5,
+ "elastic_limit": {
+  "F_EL": 443.08455449850936,
+  "F_EL_nominal": 844.0241168478262,
+  "critical_hinge": "S2"
+ },
+ "limit_load": {
+  "F_PL": 1513.6647754805604,
+  "F_PL_upper": 1747.8295311731122,
+  "lambda_up": 1.1547005383792517,
+  "c": 0.4117975312468368,
+  "governing": "interior quarter cells"
+ },
+ "corner": {
+  "FAMP": 886.1691089970187,
+  "FM": 1070.580220982051
+ },
+ "shakedown_limits": [
+  {
+   "R": 0.0,
+   "lam": 1.0,
+   "F_max": 886.1691089970187,
+   "mechanism": "force range"
+  },
+  {
+   "R": 0.0,
+   "lam": 1.1547005383792517,
+   "F_max": 886.1691089970187,
+   "mechanism": "force range"
+  },
+  {
+   "R": 0.1,
+   "lam": 1.0,
+   "F_max": 984.6323433300208,
+   "mechanism": "force range"
+  },
+  {
+   "R": 0.1,
+   "lam": 1.1547005383792517,
+   "F_max": 984.6323433300208,
+   "mechanism": "force range"
+  },
+  {
+   "R": 0.5,
+   "lam": 1.0,
+   "F_max": 1513.6647754805604,
+   "mechanism": "collapse"
+  },
+  {
+   "R": 0.5,
+   "lam": 1.1547005383792517,
+   "F_max": 1747.8295311731122,
+   "mechanism": "collapse"
+  },
+  {
+   "R": 0.7,
+   "lam": 1.0,
+   "F_max": 1513.6647754805604,
+   "mechanism": "collapse"
+  },
+  {
+   "R": 0.7,
+   "lam": 1.1547005383792517,
+   "F_max": 1747.8295311731122,
+   "mechanism": "collapse"
+  }
+ ],
+ "single_quarter_cell": {
+  "F_EL": 326.9407713793492,
+  "F_PL": 1045.6598494216985
+ }
+}
