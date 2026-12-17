@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these codes or data, please cite them as below."
+title: "Direct Methods 2027: shakedown of auxetic AA6061-T6 specimens"
+type: software
+authors:
+  - family-names: Manzano
+    given-names: Rodrigo
+    affiliation: Lehigh University
+  # add the co-authors of the paper here, in the same form
+version: "1.0.0"
+date-released: "2026-12-17"     # TODO: the date of the GitHub release
+# doi: 10.5281/zenodo.XXXXXXX    # TODO: the DOI of the code (from the GitHub-Zenodo release)
+# license: MIT                   # TODO: the licence of the code
+references:
+  - type: dataset
+    title: "Data of Direct Methods 2027: DIC exports, force records and FE models of the auxetic AA6061-T6 shakedown tests"
+    authors:
+      - family-names: Manzano
+        given-names: Rodrigo
+    doi: 10.7910/DVN/1T1JXJ
+    url: "https://doi.org/10.7910/DVN/1T1JXJ"
+    publisher:
+      name: Harvard Dataverse
