@@ -1,4 +1,4 @@
-# Direct Methods 2027: shakedown of auxetic AA6061-T6 specimens
+# Direct Methods 2027: Shakedown of Auxetic AA6061-T6 Specimens
 
 This repository has everything needed to recreate the results and figures of the paper: the
 experimental shakedown analysis of the DIC measurements, the theoretical and numerical
